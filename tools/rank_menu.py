@@ -62,7 +62,8 @@ def sidebar(kind):
     top = kind == "header"
     bottom = kind == "last"
     w = EDGE + SIDE_W + GAP
-    h = ROW + (EDGE if top or bottom else 0)
+    # the dialog clips below its last button, so the bottom outline sits in that row's 2 px gap
+    h = ROW + (EDGE if top else 0)
     img = canvas(w, h)
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, w - 1, h - 1], fill=BG_SIDE)
@@ -85,7 +86,7 @@ def content(width, kind, right_edge, divider=False):
     top = kind == "header"
     bottom = kind == "footer"
     w = width + (EDGE if right_edge else GAP)
-    h = ROW + (EDGE if top or bottom else 0)
+    h = ROW + (EDGE if top else 0)
     img = canvas(w, h)
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, w - 1, h - 1], fill=BG_MAIN)
@@ -116,11 +117,12 @@ TILES = [
     ("", "half_r_row", content(HALF_W, "row", True), 13),
     ("", "half_l_footer", content(HALF_W, "footer", False, True), 13),
     ("", "half_r_footer", content(HALF_W, "footer", True), 13),
+    ("", "main_empty", content(MAIN_W, "empty", True), 13),
 ]
 
 
 # Glyphs may be at most 256 px wide: the 303 px ranks tiles are drawn as two halves (left 152 px + right 151 px).
-SPLIT = {"main_header": "", "main_row": "", "main_footer": ""}
+SPLIT = {"main_header": "", "main_row": "", "main_footer": "", "main_empty": ""}
 
 
 def main():

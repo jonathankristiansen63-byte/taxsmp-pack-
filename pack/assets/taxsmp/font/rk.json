@@ -40,7 +40,7 @@
       "type": "bitmap",
       "file": "taxsmp:r/side_last.png",
       "ascent": 13,
-      "height": 25,
+      "height": 22,
       "chars": [
         "\ue904"
       ]
@@ -85,7 +85,7 @@
       "type": "bitmap",
       "file": "taxsmp:r/main_footer_a.png",
       "ascent": 13,
-      "height": 25,
+      "height": 22,
       "chars": [
         "\ue907"
       ]
@@ -94,7 +94,7 @@
       "type": "bitmap",
       "file": "taxsmp:r/main_footer_b.png",
       "ascent": 13,
-      "height": 25,
+      "height": 22,
       "chars": [
         "\ue910"
       ]
@@ -139,7 +139,7 @@
       "type": "bitmap",
       "file": "taxsmp:r/half_l_footer.png",
       "ascent": 13,
-      "height": 25,
+      "height": 22,
       "chars": [
         "\ue90c"
       ]
@@ -148,9 +148,27 @@
       "type": "bitmap",
       "file": "taxsmp:r/half_r_footer.png",
       "ascent": 13,
-      "height": 25,
+      "height": 22,
       "chars": [
         "\ue90d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/main_empty_a.png",
+      "ascent": 13,
+      "height": 22,
+      "chars": [
+        "\ue911"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/main_empty_b.png",
+      "ascent": 13,
+      "height": 22,
+      "chars": [
+        "\ue912"
       ]
     }
   ]
