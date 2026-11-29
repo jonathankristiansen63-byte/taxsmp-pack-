@@ -1,0 +1,130 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/side_header.png",
+      "ascent": 16,
+      "height": 25,
+      "chars": [
+        "\ue900"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/side_selected.png",
+      "ascent": 13,
+      "height": 22,
+      "chars": [
+        "\ue901"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/side_empty.png",
+      "ascent": 13,
+      "height": 22,
+      "chars": [
+        "\ue902"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/side_line.png",
+      "ascent": 13,
+      "height": 22,
+      "chars": [
+        "\ue903"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/side_last.png",
+      "ascent": 13,
+      "height": 25,
+      "chars": [
+        "\ue904"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/main_header.png",
+      "ascent": 16,
+      "height": 25,
+      "chars": [
+        "\ue905"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/main_row.png",
+      "ascent": 13,
+      "height": 22,
+      "chars": [
+        "\ue906"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/main_footer.png",
+      "ascent": 13,
+      "height": 25,
+      "chars": [
+        "\ue907"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/half_l_header.png",
+      "ascent": 16,
+      "height": 25,
+      "chars": [
+        "\ue908"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/half_r_header.png",
+      "ascent": 16,
+      "height": 25,
+      "chars": [
+        "\ue909"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/half_l_row.png",
+      "ascent": 13,
+      "height": 22,
+      "chars": [
+        "\ue90a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/half_r_row.png",
+      "ascent": 13,
+      "height": 22,
+      "chars": [
+        "\ue90b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/half_l_footer.png",
+      "ascent": 13,
+      "height": 25,
+      "chars": [
+        "\ue90c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/half_r_footer.png",
+      "ascent": 13,
+      "height": 25,
+      "chars": [
+        "\ue90d"
+      ]
+    }
+  ]
+}
