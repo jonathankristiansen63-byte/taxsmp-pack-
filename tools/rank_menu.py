@@ -119,14 +119,26 @@ TILES = [
 ]
 
 
+# Glyphs may be at most 256 px wide: the 303 px ranks tiles are drawn as two halves (left 152 px + right 151 px).
+SPLIT = {"main_header": "", "main_row": "", "main_footer": ""}
+
+
 def main():
     TEX.mkdir(parents=True, exist_ok=True)
+    for old in TEX.glob("*.png"):
+        old.unlink()
     providers = []
     for char, name, img, ascent in TILES:
-        img.save(TEX / f"{name}.png")
-        providers.append({"type": "bitmap", "file": f"taxsmp:r/{name}.png", "ascent": ascent,
-                          "height": img.height, "chars": [char]})
-        print(f"{hex(ord(char))} {name}: {img.width}x{img.height} ascent {ascent}")
+        parts = [(char, name, img)]
+        if name in SPLIT:
+            half = 152
+            parts = [(char, name + "_a", img.crop((0, 0, half, img.height))),
+                     (SPLIT[name], name + "_b", img.crop((half, 0, img.width, img.height)))]
+        for c, n, im in parts:
+            im.save(TEX / f"{n}.png")
+            providers.append({"type": "bitmap", "file": f"taxsmp:r/{n}.png", "ascent": ascent,
+                              "height": im.height, "chars": [c]})
+            print(f"{hex(ord(c))} {n}: {im.width}x{im.height} ascent {ascent}")
     (ASSETS / "font/rk.json").write_text(json.dumps({"providers": providers}, indent=2), encoding="utf-8")
 
 

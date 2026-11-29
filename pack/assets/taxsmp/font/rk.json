@@ -47,7 +47,7 @@
     },
     {
       "type": "bitmap",
-      "file": "taxsmp:r/main_header.png",
+      "file": "taxsmp:r/main_header_a.png",
       "ascent": 16,
       "height": 25,
       "chars": [
@@ -56,7 +56,16 @@
     },
     {
       "type": "bitmap",
-      "file": "taxsmp:r/main_row.png",
+      "file": "taxsmp:r/main_header_b.png",
+      "ascent": 16,
+      "height": 25,
+      "chars": [
+        "\ue90e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/main_row_a.png",
       "ascent": 13,
       "height": 22,
       "chars": [
@@ -65,11 +74,29 @@
     },
     {
       "type": "bitmap",
-      "file": "taxsmp:r/main_footer.png",
+      "file": "taxsmp:r/main_row_b.png",
+      "ascent": 13,
+      "height": 22,
+      "chars": [
+        "\ue90f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/main_footer_a.png",
       "ascent": 13,
       "height": 25,
       "chars": [
         "\ue907"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:r/main_footer_b.png",
+      "ascent": 13,
+      "height": 25,
+      "chars": [
+        "\ue910"
       ]
     },
     {
