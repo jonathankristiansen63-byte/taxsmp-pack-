@@ -77,7 +77,8 @@ def check_fonts():
                 ns, rel = "minecraft", ns
             tex = PACK / "assets" / ns / "textures" / rel
             # The settings menu reuses the game's own textures (ASCII sheet, item icons).
-            if p["file"].startswith("minecraft:") and not tex.exists():
+            # taxsmp:vc points at Simple Voice Chat's own icons, which only players with the mod have.
+            if p["file"].startswith(("minecraft:", "voicechat:")) and not tex.exists():
                 continue
             if not tex.exists():
                 fail(f"{font.name}: texture {p['file']} not found at {tex.relative_to(ROOT)}")
