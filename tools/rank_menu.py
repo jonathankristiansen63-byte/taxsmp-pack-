@@ -33,7 +33,7 @@ GAP = 2
 ROW = 22  # 20 px button + 2 px gap
 SIDE_W, MAIN_W, HALF_W = 120, 300, 149
 
-BORDER = (41, 128, 205, 255)     # thin blue outline around the window
+BORDER = (255, 215, 0, 255)      # thin gold outline around the window (the OWNER gold)
 BG_MAIN = (30, 31, 34, 255)
 BG_SIDE = (24, 24, 27, 255)
 HEADER = (37, 38, 42, 255)
@@ -47,11 +47,14 @@ def canvas(w, h):
 
 
 def frame(d, w, h, top, bottom, left, right):
-    """Outer window border on the requested sides (1 px blue line, rest of the 3 px edge is panel colour)."""
+    """
+    Outer window border on the requested sides (1 px gold line). The dialog only shows the buttons themselves: the 3 px
+    above the first row and the 2 px gap under the last row are cut off, so those lines sit just inside the buttons.
+    """
     if top:
-        d.line([0, 0, w - 1, 0], fill=BORDER)
+        d.line([0, EDGE, w - 1, EDGE], fill=BORDER)
     if bottom:
-        d.line([0, h - 1, w - 1, h - 1], fill=BORDER)
+        d.line([0, ROW - GAP - 1, w - 1, ROW - GAP - 1], fill=BORDER)
     if left:
         d.line([0, 0, 0, h - 1], fill=BORDER)
     if right:
