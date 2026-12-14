@@ -1,0 +1,283 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_member.png",
+      "ascent": -5,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_member.png",
+      "ascent": -41,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_member.png",
+      "ascent": -77,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxer.png",
+      "ascent": -5,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxer.png",
+      "ascent": -41,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxer.png",
+      "ascent": -77,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxerp.png",
+      "ascent": -5,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxerp.png",
+      "ascent": -41,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxerp.png",
+      "ascent": -77,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxerpp.png",
+      "ascent": -5,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxerpp.png",
+      "ascent": -41,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxerpp.png",
+      "ascent": -77,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxerppp.png",
+      "ascent": -5,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxerppp.png",
+      "ascent": -41,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_taxerppp.png",
+      "ascent": -77,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_media.png",
+      "ascent": -5,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_media.png",
+      "ascent": -41,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_media.png",
+      "ascent": -77,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_locked.png",
+      "ascent": -5,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_locked.png",
+      "ascent": -41,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/card_locked.png",
+      "ascent": -77,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/state_ready.png",
+      "ascent": -26,
+      "height": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/state_ready.png",
+      "ascent": -62,
+      "height": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/state_ready.png",
+      "ascent": -98,
+      "height": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/state_time.png",
+      "ascent": -26,
+      "height": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/state_time.png",
+      "ascent": -62,
+      "height": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/state_time.png",
+      "ascent": -98,
+      "height": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/state_lock.png",
+      "ascent": -25,
+      "height": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/state_lock.png",
+      "ascent": -61,
+      "height": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/state_lock.png",
+      "ascent": -97,
+      "height": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:v/plate_tab.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

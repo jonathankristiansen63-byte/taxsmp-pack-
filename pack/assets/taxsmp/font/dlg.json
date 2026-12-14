@@ -146,6 +146,42 @@
     },
     {
       "type": "bitmap",
+      "file": "taxsmp:s/d_card.png",
+      "ascent": 13,
+      "height": 23,
+      "chars": [
+        "\ue440"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:s/d_hcard.png",
+      "ascent": 13,
+      "height": 23,
+      "chars": [
+        "\ue441"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:s/d_hempty.png",
+      "ascent": 13,
+      "height": 23,
+      "chars": [
+        "\ue442"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "taxsmp:s/d_hlocked.png",
+      "ascent": 13,
+      "height": 23,
+      "chars": [
+        "\ue443"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "minecraft:item/oak_sign.png",
       "ascent": 11,
       "height": 16,

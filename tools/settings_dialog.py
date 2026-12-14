@@ -55,6 +55,29 @@ STONE = (96, 96, 102, 255)
 STONE_LIGHT = (130, 130, 138, 255)
 STONE_DARK = (52, 52, 58, 255)
 
+# Royal Vault look (Dec 2026): navy plates in a navy well, gold window rim, gold header ribbon,
+# green ON / red OFF switches. The text colours live in TaxSettings.Dialogs (V_* colours).
+INK = (8, 16, 34, 255)
+HI = (61, 92, 152, 255)
+BLACK = INK
+FACE = (42, 68, 120, 255)
+SHADOW = (13, 24, 48, 255)
+WELL = (23, 40, 74, 255)
+WELL_DARK = (8, 16, 34, 255)
+GOLD = (244, 196, 48, 255)
+GOLD_LIGHT = (255, 240, 160, 255)
+GOLD_DARK = (168, 116, 14, 255)
+GOLD_INK = (40, 26, 2, 255)
+MINT = (47, 154, 74, 255)
+MINT_LIGHT = (120, 214, 130, 255)
+MINT_DARK = (18, 74, 34, 255)
+RED = (150, 40, 40, 255)
+RED_LIGHT = (214, 100, 100, 255)
+RED_DARK = (70, 14, 14, 255)
+STONE = (42, 68, 120, 255)
+STONE_LIGHT = (61, 92, 152, 255)
+STONE_DARK = (13, 24, 48, 255)
+
 # Pictures (each the char for one bitmap provider).
 L_ROW, L_SEL, L_HEAD = 0xE400, 0xE401, 0xE402
 R_ROW_A, R_ROW_B, R_HEAD_A, R_HEAD_B = 0xE410, 0xE411, 0xE412, 0xE413
@@ -105,7 +128,7 @@ def hline(d, x0, x1, y, color):
     d.line([x0, y, x1, y], fill=color)
 
 
-def plate(d, x0, x1, y0, y1, face=FACE, light=WHITE, dark=SHADOW, left=True, right=True, outline=None):
+def plate(d, x0, x1, y0, y1, face=FACE, light=HI, dark=SHADOW, left=True, right=True, outline=None):
     """A raised plate from x0..x1, y0..y1 (either side may be cut off where the picture is split in halves)."""
     if outline:
         d.rectangle([x0, y0, x1, y1], fill=outline)
@@ -125,51 +148,51 @@ def ring_plate(d, x0, x1, y0, y1, left=True, right=True):
     """Header: silver plate inside a black / gold ring."""
     d.rectangle([x0, y0, x1, y1], fill=BLACK)
     gx0, gx1 = (x0 + 1 if left else x0), (x1 - 1 if right else x1)
-    d.rectangle([gx0, y0 + 1, gx1, y1 - 1], fill=GOLD)
+    d.rectangle([gx0, y0 + 1, gx1, y1 - 1], fill=GOLD_DARK)
     hline(d, gx0, gx1, y0 + 1, GOLD_LIGHT)
     hline(d, gx0, gx1, y1 - 1, GOLD_DARK)
     fx0, fx1 = (x0 + 2 if left else x0), (x1 - 2 if right else x1)
-    d.rectangle([fx0, y0 + 2, fx1, y1 - 2], fill=FACE)
-    hline(d, fx0, fx1, y0 + 2, WHITE)
+    d.rectangle([fx0, y0 + 2, fx1, y1 - 2], fill=GOLD)
+    hline(d, fx0, fx1, y0 + 2, GOLD_LIGHT)
 
 
 def left_pads(d, y0, y1):
     vline(d, 0, y0, y1, BLACK)
-    vline(d, 1, y0, y1, FACE)
+    vline(d, 1, y0, y1, GOLD)
     vline(d, 2, y0, y1, WELL_DARK)
 
 
 def right_pads(d, x, y0, y1):
-    vline(d, x, y0, y1, WHITE)
-    vline(d, x + 1, y0, y1, FACE)
+    vline(d, x, y0, y1, GOLD_LIGHT)
+    vline(d, x + 1, y0, y1, GOLD)
     vline(d, x + 2, y0, y1, BLACK)
 
 
 def top_frame(d, width, left_edge=False, right_edge=False):
     """Rows 0..2 of a header picture: the window's top edge, then the well's dark top edge."""
     hline(d, 0, width - 1, 0, BLACK)
-    hline(d, 0, width - 1, 1, FACE)
+    hline(d, 0, width - 1, 1, GOLD)
     hline(d, 0, width - 1, 2, WELL_DARK)
     if left_edge:
         vline(d, 0, 0, 2, BLACK)
-        d.point((1, 2), fill=FACE)
+        d.point((1, 2), fill=GOLD)
     if right_edge:
         vline(d, width - 1, 0, 2, BLACK)
-        d.point((width - 2, 2), fill=FACE)
-        d.point((width - 3, 2), fill=WHITE)
+        d.point((width - 2, 2), fill=GOLD)
+        d.point((width - 3, 2), fill=GOLD_LIGHT)
 
 
 def close_bottom(d, width, y, left_edge=False, right_edge=False):
     """The window's bottom edge on rows y..y+2: the well's light edge, the silver rim, the black outline."""
-    hline(d, 0, width - 1, y, WHITE)
-    hline(d, 0, width - 1, y + 1, FACE)
+    hline(d, 0, width - 1, y, GOLD_LIGHT)
+    hline(d, 0, width - 1, y + 1, GOLD)
     hline(d, 0, width - 1, y + 2, BLACK)
     if left_edge:
         vline(d, 0, y, y + 2, BLACK)
-        d.point((1, y), fill=FACE)
+        d.point((1, y), fill=GOLD)
     if right_edge:
         vline(d, width - 1, y, y + 2, BLACK)
-        d.point((width - 2, y), fill=FACE)
+        d.point((width - 2, y), fill=GOLD)
 
 
 def left_picture(kind):
@@ -207,9 +230,10 @@ def right_last(half):
     img = Image.new("RGBA", (R_PIC, ROW_H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     if half == "a":
-        d.rectangle([1, 0, R_PIC - 1, LAST_PLATE_BOTTOM], fill=WELL)
+        d.rectangle([3, 0, R_PIC - 1, LAST_PLATE_BOTTOM], fill=WELL)
+        left_pads(d, 0, LAST_PLATE_BOTTOM)
         plate(d, PAD, R_PIC - 1, 0, LAST_PLATE_BOTTOM, left=True, right=False)
-        close_bottom(d, R_PIC, LAST_PLATE_BOTTOM + 1)
+        close_bottom(d, R_PIC, LAST_PLATE_BOTTOM + 1, left_edge=True)
     else:
         d.rectangle([0, 0, R_PIC - PAD - 1, LAST_PLATE_BOTTOM], fill=WELL)
         right_pads(d, R_PIC - PAD, 0, LAST_PLATE_BOTTOM)
@@ -224,13 +248,11 @@ def right_picture(half, head=False):
     img = Image.new("RGBA", (R_PIC, ROW_H + oy), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     if head:
-        top_frame(d, R_PIC, right_edge=half == "b")
-        if half == "a":
-            d.point((0, 1), fill=(0, 0, 0, 0))
-            d.point((0, 2), fill=(0, 0, 0, 0))
+        top_frame(d, R_PIC, left_edge=half == "a", right_edge=half == "b")
     if half == "a":
-        # x 0 overlaps the left column's plate edge: leave it clear. x 1..2 are the 2 px column gap.
-        d.rectangle([1, oy, R_PIC - 1, oy + ROW_H - 1], fill=WELL)
+        # Card pages (Dec 2026): the right column stands alone, so its left half carries the window's left edge.
+        d.rectangle([3, oy, R_PIC - 1, oy + ROW_H - 1], fill=WELL)
+        left_pads(d, oy, oy + ROW_H - 1)
         x0, x1, left, right = PAD, R_PIC - 1, True, False
     else:
         d.rectangle([0, oy, R_PIC - PAD - 1, oy + ROW_H - 1], fill=WELL)
@@ -247,15 +269,15 @@ def bottom(width, half):
     """3 px under the last row: the well's light bottom edge, the silver rim and the black outline."""
     img = Image.new("RGBA", (width, 3), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    hline(d, 0, width - 1, 0, WHITE)
-    hline(d, 0, width - 1, 1, FACE)
+    hline(d, 0, width - 1, 0, GOLD_LIGHT)
+    hline(d, 0, width - 1, 1, GOLD)
     hline(d, 0, width - 1, 2, BLACK)
     if half in ("l", "a"):
         vline(d, 0, 0, 2, BLACK)
-        d.point((1, 0), fill=FACE)
+        d.point((1, 0), fill=GOLD)
     if half == "b":
         vline(d, width - 1, 0, 2, BLACK)
-        d.point((width - 2, 0), fill=FACE)
+        d.point((width - 2, 0), fill=GOLD)
     return img
 
 
@@ -282,6 +304,25 @@ def badge(state):
                 if ch == "#":
                     d.point((x + i, 2 + j), fill=WHITE)
         x += len(g[0]) + 1
+    return img
+
+
+CARD, CARD_HOME, CARD_EMPTY, CARD_LOCKED = 0xE440, 0xE441, 0xE442, 0xE443
+
+
+def card(width, face, light, dark, rim=True):
+    """A stand-alone card around its button (button + 2 wide). Top edge at the button's top, 23 px tall, so the
+    plate reaches down past the second text line (descriptions sit at y 12..19): ink outline, thin gold rim, navy face."""
+    img = Image.new("RGBA", (width + 2, 23), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, width + 1, 22], fill=INK)
+    if rim:
+        d.rectangle([1, 1, width, 21], fill=GOLD_DARK)
+        hline(d, 1, width, 1, GOLD)
+        vline(d, 1, 1, 21, GOLD)
+        plate(d, 2, width - 1, 2, 20, face, light, dark)
+    else:
+        plate(d, 1, width, 1, 21, face, light, dark)
     return img
 
 
@@ -319,6 +360,11 @@ def main():
     for name, state, char in (("d_on", "on", SW_ON), ("d_off", "off", SW_OFF), ("d_soon", "soon", SW_SOON)):
         badge(state).save(TEX / f"{name}.png")
         providers.append(bitmap(f"taxsmp:s/{name}.png", 8, 10, [chr(char)]))  # top at y=5
+    for name, img, char in (("d_card", card(150, FACE, HI, SHADOW), CARD), ("d_hcard", card(112, FACE, HI, SHADOW), CARD_HOME),
+                            ("d_hempty", card(112, WELL, FACE, INK, rim=False), CARD_EMPTY),
+                            ("d_hlocked", card(112, (14, 24, 46, 255), (24, 38, 68, 255), INK, rim=False), CARD_LOCKED)):
+        img.save(TEX / f"{name}.png")
+        providers.append(bitmap(f"taxsmp:s/{name}.png", 13, 23, [chr(char)]))  # top at y=0
     for i, path in enumerate(ICONS):
         providers.append(bitmap(f"minecraft:{path}.png", 11, 16, [chr(ICON_BASE + i)]))  # top at y=2
     providers.append({"type": "space", "advances": {ch: -n for n, ch in MOVE_LEFT.items()} | {ch: n for n, ch in MOVE_RIGHT.items()}})

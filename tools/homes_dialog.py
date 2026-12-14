@@ -45,7 +45,25 @@ MINT_DARK = (24, 122, 82, 255)
 STONE = (60, 60, 66, 255)
 STONE_LIGHT = (96, 96, 104, 255)
 STONE_DARK = (34, 34, 38, 255)
-LOCKED = {"face": (136, 136, 136, 255), "light": (166, 166, 166, 255), "dark": (80, 80, 80, 255), "hatch": (124, 124, 124, 255),
+# Royal Vault palette (Dec 2026), same as settings_dialog.py.
+BLACK = (8, 16, 34, 255)
+WHITE = (61, 92, 152, 255)
+FACE = (42, 68, 120, 255)
+SHADOW = (13, 24, 48, 255)
+WELL = (23, 40, 74, 255)
+WELL_DARK = (8, 16, 34, 255)
+GOLD = (244, 196, 48, 255)
+GOLD_LIGHT = (255, 240, 160, 255)
+GOLD_DARK = (168, 116, 14, 255)
+MINT = (47, 154, 74, 255)
+MINT_LIGHT = (120, 214, 130, 255)
+MINT_DARK = (18, 74, 34, 255)
+STONE = (14, 24, 46, 255)
+STONE_LIGHT = (24, 38, 68, 255)
+STONE_DARK = (8, 16, 34, 255)
+LOCKED = {"face": (14, 24, 46, 255), "light": (24, 38, 68, 255), "dark": (8, 16, 34, 255), "hatch": (20, 32, 58, 255),
+          "slot": (10, 18, 36, 255)}
+_OLD_LOCKED = {"face": (136, 136, 136, 255), "light": (166, 166, 166, 255), "dark": (80, 80, 80, 255), "hatch": (124, 124, 124, 255),
           "slot": (104, 104, 104, 255)}
 OPEN = {"face": FACE, "light": WHITE, "dark": SHADOW, "hatch": None, "slot": WELL}
 
@@ -57,9 +75,9 @@ END_A, END_B, END_L, END_R = 0xE629, 0xE62A, 0xE62B, 0xE62C  # list ends: list h
 BTN_ADD, BTN_LOCKED = 0xE62D, 0xE62E  # mint "+ Set Here", stone "Unlock"
 BIG_YES, BIG_NO = 0xE630, 0xE631  # 148 px confirm buttons (TaxSettings.Dialogs.confirmReset)
 BIG_W, BIG_H = 148, 20
-RED = (201, 74, 74, 255)
-RED_LIGHT = (240, 128, 128, 255)
-RED_DARK = (122, 31, 31, 255)
+RED = (150, 40, 40, 255)
+RED_LIGHT = (214, 100, 100, 255)
+RED_DARK = (70, 14, 14, 255)
 END_H = ROW_H - 2  # a closing row stops at its button's bottom edge
 R_PIC, L_PIC = 300 // 2 + PAD, 130 + 2 + PAD  # TaxSettings.Dialogs row picture widths
 ICON_BASE = 0xE000
