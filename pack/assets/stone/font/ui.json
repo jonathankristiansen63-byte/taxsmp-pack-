@@ -1,0 +1,772 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uef38": 200,
+        "\uef39": 199,
+        "\uef3a": 198,
+        "\uef3b": 197,
+        "\uef3c": 196,
+        "\uef3d": 195,
+        "\uef3e": 194,
+        "\uef3f": 193,
+        "\uef40": 192,
+        "\uef41": 191,
+        "\uef42": 190,
+        "\uef43": 189,
+        "\uef44": 188,
+        "\uef45": 187,
+        "\uef46": 186,
+        "\uef47": 185,
+        "\uef48": 184,
+        "\uef49": 183,
+        "\uef4a": 182,
+        "\uef4b": 181,
+        "\uef4c": 180,
+        "\uef4d": 179,
+        "\uef4e": 178,
+        "\uef4f": 177,
+        "\uef50": 176,
+        "\uef51": 175,
+        "\uef52": 174,
+        "\uef53": 173,
+        "\uef54": 172,
+        "\uef55": 171,
+        "\uef56": 170,
+        "\uef57": 169,
+        "\uef58": 168,
+        "\uef59": 167,
+        "\uef5a": 166,
+        "\uef5b": 165,
+        "\uef5c": 164,
+        "\uef5d": 163,
+        "\uef5e": 162,
+        "\uef5f": 161,
+        "\uef60": 160,
+        "\uef61": 159,
+        "\uef62": 158,
+        "\uef63": 157,
+        "\uef64": 156,
+        "\uef65": 155,
+        "\uef66": 154,
+        "\uef67": 153,
+        "\uef68": 152,
+        "\uef69": 151,
+        "\uef6a": 150,
+        "\uef6b": 149,
+        "\uef6c": 148,
+        "\uef6d": 147,
+        "\uef6e": 146,
+        "\uef6f": 145,
+        "\uef70": 144,
+        "\uef71": 143,
+        "\uef72": 142,
+        "\uef73": 141,
+        "\uef74": 140,
+        "\uef75": 139,
+        "\uef76": 138,
+        "\uef77": 137,
+        "\uef78": 136,
+        "\uef79": 135,
+        "\uef7a": 134,
+        "\uef7b": 133,
+        "\uef7c": 132,
+        "\uef7d": 131,
+        "\uef7e": 130,
+        "\uef7f": 129,
+        "\uef80": 128,
+        "\uef81": 127,
+        "\uef82": 126,
+        "\uef83": 125,
+        "\uef84": 124,
+        "\uef85": 123,
+        "\uef86": 122,
+        "\uef87": 121,
+        "\uef88": 120,
+        "\uef89": 119,
+        "\uef8a": 118,
+        "\uef8b": 117,
+        "\uef8c": 116,
+        "\uef8d": 115,
+        "\uef8e": 114,
+        "\uef8f": 113,
+        "\uef90": 112,
+        "\uef91": 111,
+        "\uef92": 110,
+        "\uef93": 109,
+        "\uef94": 108,
+        "\uef95": 107,
+        "\uef96": 106,
+        "\uef97": 105,
+        "\uef98": 104,
+        "\uef99": 103,
+        "\uef9a": 102,
+        "\uef9b": 101,
+        "\uef9c": 100,
+        "\uef9d": 99,
+        "\uef9e": 98,
+        "\uef9f": 97,
+        "\uefa0": 96,
+        "\uefa1": 95,
+        "\uefa2": 94,
+        "\uefa3": 93,
+        "\uefa4": 92,
+        "\uefa5": 91,
+        "\uefa6": 90,
+        "\uefa7": 89,
+        "\uefa8": 88,
+        "\uefa9": 87,
+        "\uefaa": 86,
+        "\uefab": 85,
+        "\uefac": 84,
+        "\uefad": 83,
+        "\uefae": 82,
+        "\uefaf": 81,
+        "\uefb0": 80,
+        "\uefb1": 79,
+        "\uefb2": 78,
+        "\uefb3": 77,
+        "\uefb4": 76,
+        "\uefb5": 75,
+        "\uefb6": 74,
+        "\uefb7": 73,
+        "\uefb8": 72,
+        "\uefb9": 71,
+        "\uefba": 70,
+        "\uefbb": 69,
+        "\uefbc": 68,
+        "\uefbd": 67,
+        "\uefbe": 66,
+        "\uefbf": 65,
+        "\uefc0": 64,
+        "\uefc1": 63,
+        "\uefc2": 62,
+        "\uefc3": 61,
+        "\uefc4": 60,
+        "\uefc5": 59,
+        "\uefc6": 58,
+        "\uefc7": 57,
+        "\uefc8": 56,
+        "\uefc9": 55,
+        "\uefca": 54,
+        "\uefcb": 53,
+        "\uefcc": 52,
+        "\uefcd": 51,
+        "\uefce": 50,
+        "\uefcf": 49,
+        "\uefd0": 48,
+        "\uefd1": 47,
+        "\uefd2": 46,
+        "\uefd3": 45,
+        "\uefd4": 44,
+        "\uefd5": 43,
+        "\uefd6": 42,
+        "\uefd7": 41,
+        "\uefd8": 40,
+        "\uefd9": 39,
+        "\uefda": 38,
+        "\uefdb": 37,
+        "\uefdc": 36,
+        "\uefdd": 35,
+        "\uefde": 34,
+        "\uefdf": 33,
+        "\uefe0": 32,
+        "\uefe1": 31,
+        "\uefe2": 30,
+        "\uefe3": 29,
+        "\uefe4": 28,
+        "\uefe5": 27,
+        "\uefe6": 26,
+        "\uefe7": 25,
+        "\uefe8": 24,
+        "\uefe9": 23,
+        "\uefea": 22,
+        "\uefeb": 21,
+        "\uefec": 20,
+        "\uefed": 19,
+        "\uefee": 18,
+        "\uefef": 17,
+        "\ueff0": 16,
+        "\ueff1": 15,
+        "\ueff2": 14,
+        "\ueff3": 13,
+        "\ueff4": 12,
+        "\ueff5": 11,
+        "\ueff6": 10,
+        "\ueff7": 9,
+        "\ueff8": 8,
+        "\ueff9": 7,
+        "\ueffa": 6,
+        "\ueffb": 5,
+        "\ueffc": 4,
+        "\ueffd": 3,
+        "\ueffe": 2,
+        "\uefff": 1,
+        "\uf000": 0,
+        "\uf001": -1,
+        "\uf002": -2,
+        "\uf003": -3,
+        "\uf004": -4,
+        "\uf005": -5,
+        "\uf006": -6,
+        "\uf007": -7,
+        "\uf008": -8,
+        "\uf009": -9,
+        "\uf00a": -10,
+        "\uf00b": -11,
+        "\uf00c": -12,
+        "\uf00d": -13,
+        "\uf00e": -14,
+        "\uf00f": -15,
+        "\uf010": -16,
+        "\uf011": -17,
+        "\uf012": -18,
+        "\uf013": -19,
+        "\uf014": -20,
+        "\uf015": -21,
+        "\uf016": -22,
+        "\uf017": -23,
+        "\uf018": -24,
+        "\uf019": -25,
+        "\uf01a": -26,
+        "\uf01b": -27,
+        "\uf01c": -28,
+        "\uf01d": -29,
+        "\uf01e": -30,
+        "\uf01f": -31,
+        "\uf020": -32,
+        "\uf021": -33,
+        "\uf022": -34,
+        "\uf023": -35,
+        "\uf024": -36,
+        "\uf025": -37,
+        "\uf026": -38,
+        "\uf027": -39,
+        "\uf028": -40,
+        "\uf029": -41,
+        "\uf02a": -42,
+        "\uf02b": -43,
+        "\uf02c": -44,
+        "\uf02d": -45,
+        "\uf02e": -46,
+        "\uf02f": -47,
+        "\uf030": -48,
+        "\uf031": -49,
+        "\uf032": -50,
+        "\uf033": -51,
+        "\uf034": -52,
+        "\uf035": -53,
+        "\uf036": -54,
+        "\uf037": -55,
+        "\uf038": -56,
+        "\uf039": -57,
+        "\uf03a": -58,
+        "\uf03b": -59,
+        "\uf03c": -60,
+        "\uf03d": -61,
+        "\uf03e": -62,
+        "\uf03f": -63,
+        "\uf040": -64,
+        "\uf041": -65,
+        "\uf042": -66,
+        "\uf043": -67,
+        "\uf044": -68,
+        "\uf045": -69,
+        "\uf046": -70,
+        "\uf047": -71,
+        "\uf048": -72,
+        "\uf049": -73,
+        "\uf04a": -74,
+        "\uf04b": -75,
+        "\uf04c": -76,
+        "\uf04d": -77,
+        "\uf04e": -78,
+        "\uf04f": -79,
+        "\uf050": -80,
+        "\uf051": -81,
+        "\uf052": -82,
+        "\uf053": -83,
+        "\uf054": -84,
+        "\uf055": -85,
+        "\uf056": -86,
+        "\uf057": -87,
+        "\uf058": -88,
+        "\uf059": -89,
+        "\uf05a": -90,
+        "\uf05b": -91,
+        "\uf05c": -92,
+        "\uf05d": -93,
+        "\uf05e": -94,
+        "\uf05f": -95,
+        "\uf060": -96,
+        "\uf061": -97,
+        "\uf062": -98,
+        "\uf063": -99,
+        "\uf064": -100,
+        "\uf065": -101,
+        "\uf066": -102,
+        "\uf067": -103,
+        "\uf068": -104,
+        "\uf069": -105,
+        "\uf06a": -106,
+        "\uf06b": -107,
+        "\uf06c": -108,
+        "\uf06d": -109,
+        "\uf06e": -110,
+        "\uf06f": -111,
+        "\uf070": -112,
+        "\uf071": -113,
+        "\uf072": -114,
+        "\uf073": -115,
+        "\uf074": -116,
+        "\uf075": -117,
+        "\uf076": -118,
+        "\uf077": -119,
+        "\uf078": -120,
+        "\uf079": -121,
+        "\uf07a": -122,
+        "\uf07b": -123,
+        "\uf07c": -124,
+        "\uf07d": -125,
+        "\uf07e": -126,
+        "\uf07f": -127,
+        "\uf080": -128,
+        "\uf081": -129,
+        "\uf082": -130,
+        "\uf083": -131,
+        "\uf084": -132,
+        "\uf085": -133,
+        "\uf086": -134,
+        "\uf087": -135,
+        "\uf088": -136,
+        "\uf089": -137,
+        "\uf08a": -138,
+        "\uf08b": -139,
+        "\uf08c": -140,
+        "\uf08d": -141,
+        "\uf08e": -142,
+        "\uf08f": -143,
+        "\uf090": -144,
+        "\uf091": -145,
+        "\uf092": -146,
+        "\uf093": -147,
+        "\uf094": -148,
+        "\uf095": -149,
+        "\uf096": -150,
+        "\uf097": -151,
+        "\uf098": -152,
+        "\uf099": -153,
+        "\uf09a": -154,
+        "\uf09b": -155,
+        "\uf09c": -156,
+        "\uf09d": -157,
+        "\uf09e": -158,
+        "\uf09f": -159,
+        "\uf0a0": -160,
+        "\uf0a1": -161,
+        "\uf0a2": -162,
+        "\uf0a3": -163,
+        "\uf0a4": -164,
+        "\uf0a5": -165,
+        "\uf0a6": -166,
+        "\uf0a7": -167,
+        "\uf0a8": -168,
+        "\uf0a9": -169,
+        "\uf0aa": -170,
+        "\uf0ab": -171,
+        "\uf0ac": -172,
+        "\uf0ad": -173,
+        "\uf0ae": -174,
+        "\uf0af": -175,
+        "\uf0b0": -176,
+        "\uf0b1": -177,
+        "\uf0b2": -178,
+        "\uf0b3": -179,
+        "\uf0b4": -180,
+        "\uf0b5": -181,
+        "\uf0b6": -182,
+        "\uf0b7": -183,
+        "\uf0b8": -184,
+        "\uf0b9": -185,
+        "\uf0ba": -186,
+        "\uf0bb": -187,
+        "\uf0bc": -188,
+        "\uf0bd": -189,
+        "\uf0be": -190,
+        "\uf0bf": -191,
+        "\uf0c0": -192,
+        "\uf0c1": -193,
+        "\uf0c2": -194,
+        "\uf0c3": -195,
+        "\uf0c4": -196,
+        "\uf0c5": -197,
+        "\uf0c6": -198,
+        "\uf0c7": -199,
+        "\uf0c8": -200,
+        "\uf0c9": -201,
+        "\uf0ca": -202,
+        "\uf0cb": -203,
+        "\uf0cc": -204,
+        "\uf0cd": -205,
+        "\uf0ce": -206,
+        "\uf0cf": -207,
+        "\uf0d0": -208,
+        "\uf0d1": -209,
+        "\uf0d2": -210,
+        "\uf0d3": -211,
+        "\uf0d4": -212,
+        "\uf0d5": -213,
+        "\uf0d6": -214,
+        "\uf0d7": -215,
+        "\uf0d8": -216,
+        "\uf0d9": -217,
+        "\uf0da": -218,
+        "\uf0db": -219,
+        "\uf0dc": -220,
+        "\uf0dd": -221,
+        "\uf0de": -222,
+        "\uf0df": -223,
+        "\uf0e0": -224,
+        "\uf0e1": -225,
+        "\uf0e2": -226,
+        "\uf0e3": -227,
+        "\uf0e4": -228,
+        "\uf0e5": -229
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/shop.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue501"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/auction.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue502"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/asearch.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue503"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/orders.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue504"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/osearch.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue505"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/sell.png",
+      "ascent": 13,
+      "height": 204,
+      "chars": [
+        "\ue506"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/plain1.png",
+      "ascent": 13,
+      "height": 132,
+      "chars": [
+        "\ue507"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/plain2.png",
+      "ascent": 13,
+      "height": 150,
+      "chars": [
+        "\ue508"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/plain3.png",
+      "ascent": 13,
+      "height": 168,
+      "chars": [
+        "\ue509"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/plain4.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue50a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/plain5.png",
+      "ascent": 13,
+      "height": 204,
+      "chars": [
+        "\ue50b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/plain6.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue50c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/grid1.png",
+      "ascent": 13,
+      "height": 132,
+      "chars": [
+        "\ue50d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/grid2.png",
+      "ascent": 13,
+      "height": 150,
+      "chars": [
+        "\ue50e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/grid3.png",
+      "ascent": 13,
+      "height": 168,
+      "chars": [
+        "\ue50f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/grid4.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue510"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/grid5.png",
+      "ascent": 13,
+      "height": 204,
+      "chars": [
+        "\ue511"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/grid6.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue512"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/catalog.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue513"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/draft.png",
+      "ascent": 13,
+      "height": 168,
+      "chars": [
+        "\ue514"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/confirm.png",
+      "ascent": 13,
+      "height": 168,
+      "chars": [
+        "\ue515"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/buy3.png",
+      "ascent": 13,
+      "height": 168,
+      "chars": [
+        "\ue516"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/buy4.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue517"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/deliver.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue518"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/list.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue519"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/editor.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue51a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/kits.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue51b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/travel.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue51c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/regions.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue51d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/end.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue51e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/nether.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue51f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/hole.png",
+      "ascent": -4,
+      "height": 18,
+      "chars": [
+        "\ue540"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/hole.png",
+      "ascent": -22,
+      "height": 18,
+      "chars": [
+        "\ue541"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/hole.png",
+      "ascent": -40,
+      "height": 18,
+      "chars": [
+        "\ue542"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/hole.png",
+      "ascent": -58,
+      "height": 18,
+      "chars": [
+        "\ue543"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/hole.png",
+      "ascent": -76,
+      "height": 18,
+      "chars": [
+        "\ue544"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:gui/hole.png",
+      "ascent": -94,
+      "height": 18,
+      "chars": [
+        "\ue545"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1210 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r128_0.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r128_1.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r164_2.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r164_3.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r226_2.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r226_3.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue005"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r136_2.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue006"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r136_3.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue007"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r164_0.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue008"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r226_0.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue009"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r128_4.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue00a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r100_0.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue00b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r100_4.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue00c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r226_1.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue00d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/r164_1.png",
+      "ascent": 14,
+      "height": 21,
+      "chars": [
+        "\ue00e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/medal0.png",
+      "ascent": 9,
+      "height": 11,
+      "chars": [
+        "\ue010"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/medal1.png",
+      "ascent": 9,
+      "height": 11,
+      "chars": [
+        "\ue011"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/medal2.png",
+      "ascent": 9,
+      "height": 11,
+      "chars": [
+        "\ue012"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global0.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue020"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global1.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue021"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global2.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue022"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global3.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue023"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global4.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue024"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global5.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue025"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global6.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue026"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global7.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue027"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global8.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue028"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global9.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue029"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/global10.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue02a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar1.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue041"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar2.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue042"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar3.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue043"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar4.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue044"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar5.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue045"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar6.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue046"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar7.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue047"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar8.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue048"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar9.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue049"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar10.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue04a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar11.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue04b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar12.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue04c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar13.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue04d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar14.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue04e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar15.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue04f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar16.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue050"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar17.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue051"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar18.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue052"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar19.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue053"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar20.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue054"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar21.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue055"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar22.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue056"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar23.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue057"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar24.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue058"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar25.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue059"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar26.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue05a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar27.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue05b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar28.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue05c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar29.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue05d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar30.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue05e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar31.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue05f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar32.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue060"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar33.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue061"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar34.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue062"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar35.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue063"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar36.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue064"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar37.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue065"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar38.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue066"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar39.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue067"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar40.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue068"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar41.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue069"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar42.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue06a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar43.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue06b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar44.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue06c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar45.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue06d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar46.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue06e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar47.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue06f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar48.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue070"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar49.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue071"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar50.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue072"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar51.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue073"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar52.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue074"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar53.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue075"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar54.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue076"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar55.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue077"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar56.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue078"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar57.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue079"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar58.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue07a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar59.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue07b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar60.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue07c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar61.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue07d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar62.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue07e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar63.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue07f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar64.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue080"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar65.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue081"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar66.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue082"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar67.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue083"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar68.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue084"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar69.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue085"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar70.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue086"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar71.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue087"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar72.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue088"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar73.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue089"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar74.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue08a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar75.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue08b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar76.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue08c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar77.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue08d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar78.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue08e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar79.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue08f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar80.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue090"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar81.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue091"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar82.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue092"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar83.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue093"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar84.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue094"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar85.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue095"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar86.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue096"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar87.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue097"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar88.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue098"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar89.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue099"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar90.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue09a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar91.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue09b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar92.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue09c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar93.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue09d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar94.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue09e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar95.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue09f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar96.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue0a0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar97.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue0a1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar98.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue0a2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar99.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue0a3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/bar100.png",
+      "ascent": -17,
+      "height": 2,
+      "chars": [
+        "\ue0a4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/vaultshop.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue100"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/loot.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue101"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/stats.png",
+      "ascent": 13,
+      "height": 186,
+      "chars": [
+        "\ue102"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/spawner.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue103"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stone:hub/spawnersell.png",
+      "ascent": 13,
+      "height": 168,
+      "chars": [
+        "\ue104"
+      ]
+    }
+  ]
+}
