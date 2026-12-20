@@ -1,0 +1,1 @@
+{"gui_light": "front", "textures": {"face": "pixel:item/no_wide", "particle": "pixel:item/no_wide"}, "elements": [{"from": [-9, 0, 8], "to": [25, 16, 8], "faces": {"south": {"uv": [0, 0, 16, 16], "texture": "#face"}}}], "display": {"gui": {"translation": [-9, 0, 0]}}}
