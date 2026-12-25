@@ -33,7 +33,7 @@ MOVE_RIGHT = {2 ** i: chr(0xE150 + i) for i in range(9)}
 ALT_BUTTONS = ('alt_info', 'alt_plus', 'alt_power', 'alt_scroll', 'alt_search', 'alt_prev', 'alt_next', 'alt_yes',
                'alt_no', 'alt_chest', 'alt_chart', 'alt_filter', 'alt_edit', 'alt_dollar')
 PIXEL_BUTTONS = ("plus", "minus", "yes", "no", "search", "sort", "back", "refresh", "next", "prev", "mine", "filter", "info",
-                 "sell", "drop", "amount", "back_red", "exit") + ALT_BUTTONS  # sell (gold $) and drop (orange): spawner menu; amount (wooden chest): New Order, Nov 2026
+                 "sell", "drop", "amount", "back_red", "exit", "settings") + ALT_BUTTONS  # sell (gold $) and drop (orange): spawner menu; amount (wooden chest): New Order, Nov 2026
 
 PANEL_GRAY = (198, 198, 198, 255)
 DARK = (55, 55, 55, 255)
@@ -156,8 +156,11 @@ def write_json(path, data):
 def pixel_button(name):
     """Preserve the approved sprite, its shadows and binary alpha exactly."""
     icon = Image.open(ROOT / f"src/gui-buttons-pixel/{name}.png").convert("RGBA")
-    if icon.size != (14, 16) or set(icon.getchannel("A").getdata()) != {0, 255}:
-        sys.exit(f"{name}: expected a transparent 14x16 pixel sprite with binary alpha")
+    alpha = icon.getchannel("A")
+    if icon.size == (32, 32) and alpha.getcolors() and {v for _, v in alpha.getcolors()} == {0, 255}:
+        return icon
+    if icon.size != (14, 16) or {v for _, v in alpha.getcolors()} != {0, 255}:
+        sys.exit(f"{name}: expected a transparent 14x16 or 32x32 pixel sprite with binary alpha")
     square = Image.new("RGBA", (16, 16), CLEAR)
     square.paste(icon, (1, 0))
     return square.resize((32, 32), Image.Resampling.NEAREST)
