@@ -157,10 +157,10 @@ def pixel_button(name):
     """Preserve the approved sprite, its shadows and binary alpha exactly."""
     icon = Image.open(ROOT / f"src/gui-buttons-pixel/{name}.png").convert("RGBA")
     alpha = icon.getchannel("A")
-    if icon.size == (32, 32) and alpha.getcolors() and {v for _, v in alpha.getcolors()} == {0, 255}:
+    if icon.size in ((32, 32), (256, 256)) and {v for _, v in alpha.getcolors()} == {0, 255}:
         return icon
     if icon.size != (14, 16) or {v for _, v in alpha.getcolors()} != {0, 255}:
-        sys.exit(f"{name}: expected a transparent 14x16 or 32x32 pixel sprite with binary alpha")
+        sys.exit(f"{name}: expected a transparent 14x16, 32x32 or 256x256 pixel sprite with binary alpha")
     square = Image.new("RGBA", (16, 16), CLEAR)
     square.paste(icon, (1, 0))
     return square.resize((32, 32), Image.Resampling.NEAREST)
