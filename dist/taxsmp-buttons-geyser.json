@@ -11,6 +11,16 @@
           "icon": "taxsmp_gui_search",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_search",
+        "bedrock_identifier": "taxsmp:gui_alt_search_oak_sign",
+        "display_name": "Alt_Search",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_search",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:cauldron": [
@@ -33,6 +43,16 @@
         "display_name": "Filter",
         "bedrock_options": {
           "icon": "taxsmp_gui_filter",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_filter",
+        "bedrock_identifier": "taxsmp:gui_alt_filter_hopper",
+        "display_name": "Alt_Filter",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_filter",
           "creative_category": "none"
         }
       }
@@ -59,6 +79,16 @@
           "icon": "taxsmp_gui_refresh",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_edit",
+        "bedrock_identifier": "taxsmp:gui_alt_edit_writable_book",
+        "display_name": "Alt_Edit",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_edit",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:compass": [
@@ -83,6 +113,16 @@
           "icon": "taxsmp_gui_mine",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_chest",
+        "bedrock_identifier": "taxsmp:gui_alt_chest_chest",
+        "display_name": "Alt_Chest",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_chest",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:arrow": [
@@ -103,6 +143,26 @@
         "display_name": "Next",
         "bedrock_options": {
           "icon": "taxsmp_gui_next",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_prev",
+        "bedrock_identifier": "taxsmp:gui_alt_prev_arrow",
+        "display_name": "Alt_Prev",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_prev",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_next",
+        "bedrock_identifier": "taxsmp:gui_alt_next_arrow",
+        "display_name": "Alt_Next",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_next",
           "creative_category": "none"
         }
       }
@@ -137,6 +197,16 @@
           "icon": "taxsmp_gui_minus",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_no",
+        "bedrock_identifier": "taxsmp:gui_alt_no_red_stained_glass_pane",
+        "display_name": "Alt_No",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_no",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:lime_stained_glass_pane": [
@@ -169,6 +239,36 @@
           "icon": "taxsmp_gui_info",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_info",
+        "bedrock_identifier": "taxsmp:gui_alt_info_lime_stained_glass_pane",
+        "display_name": "Alt_Info",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_info",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_plus",
+        "bedrock_identifier": "taxsmp:gui_alt_plus_lime_stained_glass_pane",
+        "display_name": "Alt_Plus",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_plus",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_yes",
+        "bedrock_identifier": "taxsmp:gui_alt_yes_lime_stained_glass_pane",
+        "display_name": "Alt_Yes",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_yes",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:green_stained_glass_pane": [
@@ -181,6 +281,16 @@
           "icon": "taxsmp_gui_yes",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_yes",
+        "bedrock_identifier": "taxsmp:gui_alt_yes_green_stained_glass_pane",
+        "display_name": "Alt_Yes",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_yes",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:lime_dye": [
@@ -191,6 +301,16 @@
         "display_name": "Yes",
         "bedrock_options": {
           "icon": "taxsmp_gui_yes",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_yes",
+        "bedrock_identifier": "taxsmp:gui_alt_yes_lime_dye",
+        "display_name": "Alt_Yes",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_yes",
           "creative_category": "none"
         }
       },
@@ -225,6 +345,26 @@
           "icon": "taxsmp_gui_no",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_no",
+        "bedrock_identifier": "taxsmp:gui_alt_no_red_dye",
+        "display_name": "Alt_No",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_no",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_power",
+        "bedrock_identifier": "taxsmp:gui_alt_power_red_dye",
+        "display_name": "Alt_Power",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_power",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:red_terracotta": [
@@ -235,6 +375,16 @@
         "display_name": "No",
         "bedrock_options": {
           "icon": "taxsmp_gui_no",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_no",
+        "bedrock_identifier": "taxsmp:gui_alt_no_red_terracotta",
+        "display_name": "Alt_No",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_no",
           "creative_category": "none"
         }
       }
@@ -249,6 +399,16 @@
           "icon": "taxsmp_gui_info",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_info",
+        "bedrock_identifier": "taxsmp:gui_alt_info_book",
+        "display_name": "Alt_Info",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_info",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:gray_stained_glass_pane": [
@@ -259,6 +419,62 @@
         "display_name": "Info",
         "bedrock_options": {
           "icon": "taxsmp_gui_info",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_info",
+        "bedrock_identifier": "taxsmp:gui_alt_info_gray_stained_glass_pane",
+        "display_name": "Alt_Info",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_info",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:paper": [
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_scroll",
+        "bedrock_identifier": "taxsmp:gui_alt_scroll_paper",
+        "display_name": "Alt_Scroll",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_scroll",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:map": [
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_chart",
+        "bedrock_identifier": "taxsmp:gui_alt_chart_map",
+        "display_name": "Alt_Chart",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_chart",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:gold_ingot": [
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_dollar",
+        "bedrock_identifier": "taxsmp:gui_alt_dollar_gold_ingot",
+        "display_name": "Alt_Dollar",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_dollar",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:pass/money",
+        "bedrock_identifier": "taxsmp:pass_money_gold_ingot",
+        "display_name": "Money",
+        "bedrock_options": {
+          "icon": "taxsmp_pass_money",
           "creative_category": "none"
         }
       }
@@ -349,18 +565,6 @@
         "display_name": "Gem",
         "bedrock_options": {
           "icon": "taxsmp_gem",
-          "creative_category": "none"
-        }
-      }
-    ],
-    "minecraft:gold_ingot": [
-      {
-        "type": "definition",
-        "model": "taxsmp:pass/money",
-        "bedrock_identifier": "taxsmp:pass_money_gold_ingot",
-        "display_name": "Money",
-        "bedrock_options": {
-          "icon": "taxsmp_pass_money",
           "creative_category": "none"
         }
       }
