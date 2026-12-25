@@ -455,6 +455,18 @@
         }
       }
     ],
+    "minecraft:comparator": [
+      {
+        "type": "definition",
+        "model": "taxsmp:b/settings",
+        "bedrock_identifier": "taxsmp:gui_settings_comparator",
+        "display_name": "Settings",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_settings",
+          "creative_category": "none"
+        }
+      }
+    ],
     "minecraft:dropper": [
       {
         "type": "definition",
