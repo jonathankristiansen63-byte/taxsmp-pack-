@@ -220,6 +220,16 @@
       },
       {
         "type": "definition",
+        "model": "taxsmp:b/exit",
+        "bedrock_identifier": "taxsmp:gui_exit_red_stained_glass_pane",
+        "display_name": "Exit",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_exit",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
         "model": "taxsmp:b/back_red",
         "bedrock_identifier": "taxsmp:gui_back_red_red_stained_glass_pane",
         "display_name": "Back_Red",
