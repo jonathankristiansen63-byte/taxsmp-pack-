@@ -7,8 +7,7 @@ font picture's top edge is at (6 + 7 - ascent), so ascent = 13 - y puts it at wi
 
 Keep the characters and sizes in sync with com.taxsmp.ui.GuiSkin in the plugin.
 
-The 10 button icons are cut from src/gui-buttons.png (made with ChatGPT): 5 columns x 2 rows.
-The approved plus/minus/yes/no sprites come from src/gui-buttons-pixel/.
+All button icons come from src/gui-buttons-pixel/.
 File names are short on purpose: Windows has a 260 character path limit.
 
     python tools/gui.py "path/to/26.3.jar"
@@ -31,7 +30,6 @@ PLATE_LEFT, PLATE_MID16, PLATE_MID1, PLATE_RIGHT = 0xE130, 0xE131, 0xE132, 0xE13
 MOVE_LEFT = {2 ** i: chr(0xE140 + i) for i in range(9)}
 MOVE_RIGHT = {2 ** i: chr(0xE150 + i) for i in range(9)}
 
-BUTTONS = ["search", "sort", "filter", "refresh", "mine", "prev", "next", "back", "yes", "no"]
 ALT_BUTTONS = ('alt_info', 'alt_plus', 'alt_power', 'alt_scroll', 'alt_search', 'alt_prev', 'alt_next', 'alt_yes',
                'alt_no', 'alt_chest', 'alt_chart', 'alt_filter', 'alt_edit', 'alt_dollar')
 PIXEL_BUTTONS = ("plus", "minus", "yes", "no", "search", "sort", "back", "refresh", "next", "prev", "mine", "filter", "info",
@@ -150,45 +148,6 @@ def plate_piece(kind):
     return img
 
 
-def information_button():
-    """Exact reference information icon with the original pixel shadow."""
-    return pixel_button('info')
-
-
-def runs(values):
-    out, start, prev = [], None, None
-    for v in values:
-        if start is None:
-            start = prev = v
-        elif v == prev + 1:
-            prev = v
-        else:
-            out.append((start, prev))
-            start = prev = v
-    out.append((start, prev))
-    return out
-
-
-def buttons(sheet_path, grid=(5, 2), resampling=Image.Resampling.LANCZOS):
-    """Export isolated sprites from a transparent sheet at inventory texture size (32x32)."""
-    sheet = Image.open(sheet_path).convert("RGBA")
-    alpha = sheet.getchannel("A").point(lambda a: 255 if a > 32 else 0).load()
-    w, h = sheet.size
-    cols = runs([x for x in range(w) if any(alpha[x, y] for y in range(0, h, 2))])
-    rows = runs([y for y in range(h) if any(alpha[x, y] for x in range(0, w, 2))])
-    if (len(cols), len(rows)) != grid:
-        sys.exit(f"Expected {grid[0]} x {grid[1]} icons in the button sheet, found {len(cols)} x {len(rows)}")
-    icons = []
-    for (y0, y1) in rows:
-        for (x0, x1) in cols:
-            icon = sheet.crop((x0, y0, x1 + 1, y1 + 1))
-            size = max(icon.size)
-            square = Image.new("RGBA", (size, size), CLEAR)
-            square.paste(icon, ((size - icon.width) // 2, (size - icon.height) // 2))
-            icons.append(square.convert("RGBa").resize((32, 32), resampling).convert("RGBA"))
-    return icons
-
-
 def write_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8", newline="\n")
@@ -245,11 +204,7 @@ def main():
 
     # Item textures must sit under textures/item/ (or block/) or Minecraft never loads them.
     (ASSETS / "textures/item/b").mkdir(parents=True, exist_ok=True)
-    icons = dict(zip(BUTTONS, buttons(ROOT / "src/gui-buttons.png")))
-    minus, plus = buttons(ROOT / "src/gui-quantity-buttons.png", (2, 1), Image.Resampling.NEAREST)
-    icons.update(plus=plus, minus=minus)
-    icons.update({name: pixel_button(name) for name in PIXEL_BUTTONS})
-    icons['info'] = information_button()
+    icons = {name: pixel_button(name) for name in PIXEL_BUTTONS}
     for name, icon in icons.items():
         icon.save(ASSETS / f"textures/item/b/{name}.png")
         write_json(ASSETS / f"models/b/{name}.json", {"parent": "minecraft:item/generated", "textures": {"layer0": f"taxsmp:item/b/{name}"}})
