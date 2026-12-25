@@ -217,6 +217,16 @@
           "icon": "taxsmp_gui_alt_no",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "taxsmp:b/back_red",
+        "bedrock_identifier": "taxsmp:gui_back_red_red_stained_glass_pane",
+        "display_name": "Back_Red",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_back_red",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:lime_stained_glass_pane": [
@@ -451,6 +461,18 @@
         "display_name": "Alt_Scroll",
         "bedrock_options": {
           "icon": "taxsmp_gui_alt_scroll",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:dropper": [
+      {
+        "type": "definition",
+        "model": "taxsmp:b/drop",
+        "bedrock_identifier": "taxsmp:gui_drop_dropper",
+        "display_name": "Drop",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_drop",
           "creative_category": "none"
         }
       }
