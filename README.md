@@ -91,12 +91,13 @@ under the alternate IDs only.
 | `taxsmp:b/alt_edit` | writable_book |
 | `taxsmp:b/alt_dollar` | gold_ingot |
 
-For Geyser, use `taxsmp:b/back_red` on a red stained glass pane and
+The red exit door uses `taxsmp:b/exit` and `taxsmp:b/back_red`. The blue back arrow
+uses `taxsmp:b/back`. For Geyser, use a red stained glass pane for all three and
 `taxsmp:b/drop` on a dropper.
 
 ## Bedrock pack for Geyser-Velocity
 
-The separate `dist/TaxSMP-Bedrock-Buttons.mcpack` contains 31 button icons
+The separate `dist/TaxSMP-Bedrock-Buttons.mcpack` contains 32 button icons
 and five RTP artwork icons, including the generated green plus and red minus.
 Copy it into each proxy's
 `plugins/Geyser-Velocity/packs/` folder, and copy `dist/taxsmp-buttons-geyser.json`

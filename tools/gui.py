@@ -33,7 +33,7 @@ MOVE_RIGHT = {2 ** i: chr(0xE150 + i) for i in range(9)}
 ALT_BUTTONS = ('alt_info', 'alt_plus', 'alt_power', 'alt_scroll', 'alt_search', 'alt_prev', 'alt_next', 'alt_yes',
                'alt_no', 'alt_chest', 'alt_chart', 'alt_filter', 'alt_edit', 'alt_dollar')
 PIXEL_BUTTONS = ("plus", "minus", "yes", "no", "search", "sort", "back", "refresh", "next", "prev", "mine", "filter", "info",
-                 "sell", "drop", "amount", "back_red") + ALT_BUTTONS  # sell (gold $) and drop (orange): spawner menu; amount (wooden chest): New Order, Nov 2026
+                 "sell", "drop", "amount", "back_red", "exit") + ALT_BUTTONS  # sell (gold $) and drop (orange): spawner menu; amount (wooden chest): New Order, Nov 2026
 
 PANEL_GRAY = (198, 198, 198, 255)
 DARK = (55, 55, 55, 255)
