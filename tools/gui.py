@@ -197,12 +197,6 @@ def write_json(path, data):
 def pixel_button(name):
     """Preserve the approved sprite, its shadows and binary alpha exactly."""
     icon = Image.open(ROOT / f"src/gui-buttons-pixel/{name}.png").convert("RGBA")
-    if name in ALT_BUTTONS:
-        if icon.size not in ((17, 18), (18, 19)):
-            sys.exit(f"{name}: expected a 17x18 or 18x19 sprite")
-        square = Image.new("RGBA", (icon.height, icon.height), CLEAR)
-        square.paste(icon, (0, 0))
-        return square.resize((icon.height * 2,) * 2, Image.Resampling.NEAREST)
     if icon.size != (14, 16) or set(icon.getchannel("A").getdata()) != {0, 255}:
         sys.exit(f"{name}: expected a transparent 14x16 pixel sprite with binary alpha")
     square = Image.new("RGBA", (16, 16), CLEAR)

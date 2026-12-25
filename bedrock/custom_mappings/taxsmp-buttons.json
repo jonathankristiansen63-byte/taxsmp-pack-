@@ -116,6 +116,16 @@
       },
       {
         "type": "definition",
+        "model": "taxsmp:b/amount",
+        "bedrock_identifier": "taxsmp:gui_amount_chest",
+        "display_name": "Amount",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_amount",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
         "model": "taxsmp:b/alt_chest",
         "bedrock_identifier": "taxsmp:gui_alt_chest_chest",
         "display_name": "Alt_Chest",
@@ -445,19 +455,17 @@
         }
       }
     ],
-    "minecraft:map": [
+    "minecraft:gold_ingot": [
       {
         "type": "definition",
-        "model": "taxsmp:b/alt_chart",
-        "bedrock_identifier": "taxsmp:gui_alt_chart_map",
-        "display_name": "Alt_Chart",
+        "model": "taxsmp:b/sell",
+        "bedrock_identifier": "taxsmp:gui_sell_gold_ingot",
+        "display_name": "Sell",
         "bedrock_options": {
-          "icon": "taxsmp_gui_alt_chart",
+          "icon": "taxsmp_gui_sell",
           "creative_category": "none"
         }
-      }
-    ],
-    "minecraft:gold_ingot": [
+      },
       {
         "type": "definition",
         "model": "taxsmp:b/alt_dollar",
@@ -475,6 +483,18 @@
         "display_name": "Money",
         "bedrock_options": {
           "icon": "taxsmp_pass_money",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:map": [
+      {
+        "type": "definition",
+        "model": "taxsmp:b/alt_chart",
+        "bedrock_identifier": "taxsmp:gui_alt_chart_map",
+        "display_name": "Alt_Chart",
+        "bedrock_options": {
+          "icon": "taxsmp_gui_alt_chart",
           "creative_category": "none"
         }
       }

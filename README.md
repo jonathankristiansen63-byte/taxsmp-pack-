@@ -68,8 +68,11 @@ The full GUI generator also uses these source sprites, so future rebuilds retain
 ### Alternate menu buttons
 
 Use these item models on the indicated materials for Geyser compatibility.
-Existing menus retain their original icons. The generator pads each PNG
-to a square and doubles its size without smoothing.
+The raised 14x16 sprites use the same 32x32 export as the original buttons.
+Search, filter, info, next, prev, yes, no and plus also use this artwork under
+their standard IDs. The dollar and chest appear as `taxsmp:b/sell` (gold ingot)
+and `taxsmp:b/amount` (chest). Chart, edit, power and scroll are available
+under the alternate IDs only.
 
 | Item model | Material |
 |---|---|
@@ -90,7 +93,7 @@ to a square and doubles its size without smoothing.
 
 ## Bedrock pack for Geyser-Velocity
 
-The separate `dist/TaxSMP-Bedrock-Buttons.mcpack` contains 27 button icons
+The separate `dist/TaxSMP-Bedrock-Buttons.mcpack` contains 29 button icons
 and five RTP artwork icons, including the generated green plus and red minus.
 Copy it into each proxy's
 `plugins/Geyser-Velocity/packs/` folder, and copy `dist/taxsmp-buttons-geyser.json`

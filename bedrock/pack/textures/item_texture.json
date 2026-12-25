@@ -117,6 +117,16 @@
         "textures/items/taxsmp/alt_scroll"
       ]
     },
+    "taxsmp_gui_sell": {
+      "textures": [
+        "textures/items/taxsmp/sell"
+      ]
+    },
+    "taxsmp_gui_amount": {
+      "textures": [
+        "textures/items/taxsmp/amount"
+      ]
+    },
     "taxsmp_gui_alt_chest": {
       "textures": [
         "textures/items/taxsmp/alt_chest"
