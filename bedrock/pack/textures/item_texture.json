@@ -67,6 +67,76 @@
         "textures/items/taxsmp/info"
       ]
     },
+    "taxsmp_gui_alt_info": {
+      "textures": [
+        "textures/items/taxsmp/alt_info"
+      ]
+    },
+    "taxsmp_gui_alt_plus": {
+      "textures": [
+        "textures/items/taxsmp/alt_plus"
+      ]
+    },
+    "taxsmp_gui_alt_search": {
+      "textures": [
+        "textures/items/taxsmp/alt_search"
+      ]
+    },
+    "taxsmp_gui_alt_prev": {
+      "textures": [
+        "textures/items/taxsmp/alt_prev"
+      ]
+    },
+    "taxsmp_gui_alt_next": {
+      "textures": [
+        "textures/items/taxsmp/alt_next"
+      ]
+    },
+    "taxsmp_gui_alt_yes": {
+      "textures": [
+        "textures/items/taxsmp/alt_yes"
+      ]
+    },
+    "taxsmp_gui_alt_no": {
+      "textures": [
+        "textures/items/taxsmp/alt_no"
+      ]
+    },
+    "taxsmp_gui_alt_filter": {
+      "textures": [
+        "textures/items/taxsmp/alt_filter"
+      ]
+    },
+    "taxsmp_gui_alt_power": {
+      "textures": [
+        "textures/items/taxsmp/alt_power"
+      ]
+    },
+    "taxsmp_gui_alt_scroll": {
+      "textures": [
+        "textures/items/taxsmp/alt_scroll"
+      ]
+    },
+    "taxsmp_gui_alt_chest": {
+      "textures": [
+        "textures/items/taxsmp/alt_chest"
+      ]
+    },
+    "taxsmp_gui_alt_chart": {
+      "textures": [
+        "textures/items/taxsmp/alt_chart"
+      ]
+    },
+    "taxsmp_gui_alt_edit": {
+      "textures": [
+        "textures/items/taxsmp/alt_edit"
+      ]
+    },
+    "taxsmp_gui_alt_dollar": {
+      "textures": [
+        "textures/items/taxsmp/alt_dollar"
+      ]
+    },
     "taxsmp_rtp_overworld": {
       "textures": [
         "textures/items/taxsmp/rtp_overworld"

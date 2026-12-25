@@ -30,7 +30,7 @@ if os.name == 'nt' and not str(ROOT).startswith(LONG_PATH):
     ROOT = Path(LONG_PATH + str(ROOT))
 PACK = ROOT / 'bedrock/pack'
 DIST = ROOT / 'dist'
-VERSION = [1, 2, 0]  # raise on every change, or Bedrock players keep their old copy
+VERSION = [1, 2, 1]  # raise on every change, or Bedrock players keep their old copy
 
 # 'sb/<name>' = TaxSMP icon (pack textures/item/sb), anything else = a vanilla item texture.
 SCOREBOARD_ICONS = ['name_tag', 'sb/money', 'sb/gem', 'egg', 'sb/key', 'sb/clock',
@@ -79,6 +79,18 @@ BASE_ITEMS = {
     'minus': ['red_stained_glass_pane'],
     'info': ['book', 'lime_stained_glass_pane', 'gray_stained_glass_pane'],
 }
+
+for button in ('info', 'plus', 'search', 'prev', 'next', 'yes', 'no', 'filter'):
+    BASE_ITEMS['alt_' + button] = BASE_ITEMS[button]
+BASE_ITEMS['alt_power'] = ['red_dye']
+BASE_ITEMS['alt_scroll'] = ['paper']
+
+BASE_ITEMS.update({
+    'alt_chest': ['chest'],
+    'alt_chart': ['map'],
+    'alt_edit': ['writable_book'],
+    'alt_dollar': ['gold_ingot'],
+})
 
 # /pass menu (TaxLink PassMenu): item model taxsmp:pass/<name> on these materials.
 # Texture: pack/assets/taxsmp/textures/item/<PASS_TEXTURE[name] or pass/name>.png

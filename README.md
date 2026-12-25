@@ -65,9 +65,32 @@ To rebuild these sprites, run `python tools/gui.py --pixel-buttons-only`,
 then `python build.py` and `python tools/bedrock_buttons.py`.
 The full GUI generator also uses these source sprites, so future rebuilds retain them.
 
+### Alternate menu buttons
+
+Use these item models on the indicated materials for Geyser compatibility.
+Existing menus retain their original icons. The generator pads each PNG
+to a square and doubles its size without smoothing.
+
+| Item model | Material |
+|---|---|
+| `taxsmp:b/alt_info` | book, lime_stained_glass_pane, gray_stained_glass_pane |
+| `taxsmp:b/alt_plus` | lime_stained_glass_pane |
+| `taxsmp:b/alt_power` | red_dye |
+| `taxsmp:b/alt_scroll` | paper |
+| `taxsmp:b/alt_search` | oak_sign |
+| `taxsmp:b/alt_prev` | arrow |
+| `taxsmp:b/alt_next` | arrow |
+| `taxsmp:b/alt_yes` | lime_stained_glass_pane, green_stained_glass_pane, lime_dye |
+| `taxsmp:b/alt_no` | red_stained_glass_pane, red_dye, red_terracotta |
+| `taxsmp:b/alt_chest` | chest |
+| `taxsmp:b/alt_chart` | map |
+| `taxsmp:b/alt_filter` | hopper |
+| `taxsmp:b/alt_edit` | writable_book |
+| `taxsmp:b/alt_dollar` | gold_ingot |
+
 ## Bedrock pack for Geyser-Velocity
 
-The separate `dist/TaxSMP-Bedrock-Buttons.mcpack` contains all 13 button icons
+The separate `dist/TaxSMP-Bedrock-Buttons.mcpack` contains 27 button icons
 and five RTP artwork icons, including the generated green plus and red minus.
 Copy it into each proxy's
 `plugins/Geyser-Velocity/packs/` folder, and copy `dist/taxsmp-buttons-geyser.json`
