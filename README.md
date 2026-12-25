@@ -57,7 +57,7 @@ The approved pixel sprites for **plus, minus, yes, no, search, sort, back, refre
 next, previous, mine, filter and information** are stored in
 `src/gui-buttons-pixel/`. These PNGs have real alpha transparency, including the
 cut corners; their black outlines and colored icon shadows are part of the buttons.
-The 32x32 and 256x256 sprites export directly. Refresh and Sort retain the original 14x16
+The 16x16 and 32x32 sprites export directly. Refresh and Sort retain the original 14x16
 sprites, padded and doubled with nearest-neighbor scaling.
 No background rectangle, glow or white smudges are included.
 
