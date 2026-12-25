@@ -1,0 +1,14 @@
+name: ChestBuilder
+version: 1.0.0
+main: com.taxsmp.builder.ChestBuilder
+api-version: '1.21.11'
+folia-supported: true
+commands:
+  chestui:
+    description: Design and preview TaxSMP chest menus
+    usage: /chestui
+permissions:
+  chestbuilder.edit:
+    default: op
+  chestbuilder.view:
+    default: true
