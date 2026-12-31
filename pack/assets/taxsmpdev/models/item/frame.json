@@ -1,0 +1,1 @@
+{"elements":[{"from":[0,0,8],"to":[16,16,8],"shade":false,"faces":{"north":{"uv":[0,0,14.375,9.875],"texture":"#0"},"south":{"uv":[0,0,14.375,9.875],"texture":"#0"}}}],"textures":{"0":"taxsmpdev:item/frame","particle":"taxsmpdev:item/frame"}}

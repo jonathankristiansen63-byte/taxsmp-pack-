@@ -1,0 +1,1 @@
+{"gui_light": "front", "textures": {"0": "taxsmpdev:item/card_end", "particle": "taxsmpdev:item/card_end"}, "elements": [{"from": [2.5, 0.25, 8], "to": [13.5, 15.75, 8], "faces": {"south": {"uv": [1.75, 1, 14.25, 15], "texture": "#0"}}}], "display": {"gui": {"scale": [4, 4, 4], "translation": [0, -9, 0]}}}

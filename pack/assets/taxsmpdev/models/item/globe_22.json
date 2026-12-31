@@ -1,0 +1,1 @@
+{"gui_light": "front", "textures": {"0": "taxsmpdev:item/globe_22", "particle": "taxsmpdev:item/globe_22"}, "elements": [{"from": [-2, -2, 8], "to": [18, 18, 8], "faces": {"south": {"uv": [0, 0, 16, 16], "texture": "#0"}}}], "display": {"gui": {"scale": [4, 4, 4], "translation": [0, 0, 0]}}}

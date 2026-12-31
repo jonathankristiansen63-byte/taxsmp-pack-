@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/generated", "textures": {"layer0": "taxsmp:item/b/alt_edit"}, "display": {"gui": {"translation": [0, 0, 0]}}}
